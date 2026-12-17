@@ -40,15 +40,15 @@ I'm **Gokul Suresh**, a full stack developer from Kochi with over three years of
         <sub><b>Express</b></sub>
       </td>
       <td align="center" valign="top" width="95">
-        <img src="https://api.iconify.design/simple-icons:socketdotio.svg?color=%238B5CF6" width="50" height="50" alt="Socket.IO" /><br />
+        <img src="https://cdn.simpleicons.org/socketdotio/8B5CF6" width="50" height="50" alt="Socket.IO" /><br />
         <sub><b>Socket.IO</b></sub>
       </td>
       <td align="center" valign="top" width="95">
-        <img src="https://api.iconify.design/simple-icons:jsonwebtokens.svg?color=%23D63AFF" width="50" height="50" alt="JWT" /><br />
+        <img src="https://cdn.simpleicons.org/jsonwebtokens/D63AFF" width="50" height="50" alt="JWT" /><br />
         <sub><b>JWT</b></sub>
       </td>
       <td align="center" valign="top" width="95">
-        <img src="https://api.iconify.design/simple-icons:stripe.svg?color=%23635BFF" width="50" height="50" alt="Stripe" /><br />
+        <img src="https://cdn.simpleicons.org/stripe/635BFF" width="50" height="50" alt="Stripe" /><br />
         <sub><b>Stripe</b></sub>
       </td>
     </tr>
@@ -136,15 +136,15 @@ I'm **Gokul Suresh**, a full stack developer from Kochi with over three years of
   <table align="center">
     <tr>
       <td align="center" valign="top" width="105">
-        <img src="https://api.iconify.design/simple-icons:claude.svg?color=%23D97757" width="50" height="50" alt="Claude Code" /><br />
+        <img src="https://cdn.simpleicons.org/claude/D97757" width="50" height="50" alt="Claude Code" /><br />
         <sub><b>Claude Code</b></sub>
       </td>
       <td align="center" valign="top" width="105">
-        <img src="https://api.iconify.design/simple-icons:githubcopilot.svg?color=%238B5CF6" width="50" height="50" alt="GitHub Copilot" /><br />
+        <img src="https://cdn.simpleicons.org/githubcopilot/8B5CF6" width="50" height="50" alt="GitHub Copilot" /><br />
         <sub><b>Copilot</b></sub>
       </td>
       <td align="center" valign="top" width="105">
-        <img src="https://api.iconify.design/simple-icons:openai.svg?color=%2310A37F" width="50" height="50" alt="ChatGPT" /><br />
+        <picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png" /><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png" width="50" height="50" alt="ChatGPT" /></picture><br />
         <sub><b>ChatGPT</b></sub>
       </td>
     </tr>
